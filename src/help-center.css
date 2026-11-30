@@ -1,0 +1,53 @@
+.help-center {
+  margin-top: 32px;
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+}
+.help-center-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.help-center-heading > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.help-center h2 {
+  margin: 0 0 6px;
+  font-size: 21px;
+}
+.help-center p {
+  margin: 0;
+  color: #555b50;
+  line-height: 1.7;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.help-center details {
+  border-top: 1px solid var(--line);
+}
+.help-center summary {
+  padding: 16px 4px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.help-center summary::marker {
+  color: #526623;
+}
+.help-center summary:focus-visible {
+  outline: 3px solid #526623;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.help-center details[open] summary {
+  color: #526623;
+}
+.help-center details > p {
+  padding: 0 4px 18px;
+  max-width: 76ch;
+}
