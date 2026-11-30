@@ -1,0 +1,72 @@
+{
+  "trainers": [
+    {
+      "email": "demo-strength@pulse.example",
+      "firstName": "Арман",
+      "lastName": "Садыков",
+      "nickName": "DemoStrengthCoach",
+      "role": "TRAINER",
+      "price": 4500,
+      "title": { "ru": "Силовая тренировка", "kk": "Күш жаттығуы", "en": "Strength training" }
+    },
+    {
+      "email": "demo-yoga@pulse.example",
+      "firstName": "Айгерим",
+      "lastName": "Сапар",
+      "nickName": "DemoYogaCoach",
+      "role": "TRAINER",
+      "price": 3500,
+      "title": {
+        "ru": "Йога и гибкость",
+        "kk": "Йога және икемділік",
+        "en": "Yoga and flexibility"
+      }
+    },
+    {
+      "email": "demo-fitness@pulse.example",
+      "firstName": "Данияр",
+      "lastName": "Омаров",
+      "nickName": "DemoFitnessCoach",
+      "role": "TRAINER",
+      "price": 4000,
+      "title": {
+        "ru": "Функциональный тренинг",
+        "kk": "Функционалдық тренинг",
+        "en": "Functional fitness"
+      }
+    }
+  ],
+  "students": [
+    {
+      "email": "demo-student-a@pulse.example",
+      "firstName": "Дана",
+      "lastName": "Алиева",
+      "nickName": "DemoStudentA",
+      "role": "STUDENT"
+    },
+    {
+      "email": "demo-student-b@pulse.example",
+      "firstName": "Тимур",
+      "lastName": "Сабит",
+      "nickName": "DemoStudentB",
+      "role": "STUDENT"
+    },
+    {
+      "email": "demo-student-c@pulse.example",
+      "firstName": "Алия",
+      "lastName": "Карим",
+      "nickName": "DemoStudentC",
+      "role": "STUDENT"
+    }
+  ],
+  "classDays": [1, 3, 5, 7],
+  "capacity": 12,
+  "plan": { "sessionCount": 4, "validityDays": 30 },
+  "studentTopUp": 50000,
+  "description": {
+    "ru": "Небольшая группа, разминка и работа над техникой. Подходит для разного уровня подготовки.",
+    "kk": "Шағын топ, қыздыру және техника. Әртүрлі дайындық деңгейлеріне сай.",
+    "en": "Small group, warm-up and technique practice. Exercises adapt to your experience."
+  },
+  "location": { "ru": "Зал A", "kk": "A залы", "en": "Hall A" }
+}

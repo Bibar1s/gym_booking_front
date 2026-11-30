@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { moneyValue, subscriptionProgress } from '../src/payment-model.js';
+assert.equal(moneyValue('10 000,50'), '10000.50');
+assert.equal(moneyValue('10 000,50'), '10000.50');
+assert.equal(moneyValue('0004,5'), '4.5');
+assert.throws(() => moneyValue('1,2,3'));
+assert.equal(subscriptionProgress({ remainingSessions: 3, totalSessions: 4 }), 75);
+assert.equal(subscriptionProgress({ remainingSessions: 0, totalSessions: 4 }), 0);
+assert.equal(subscriptionProgress({ remainingSessions: 4, totalSessions: 4 }), 100);
+assert.equal(subscriptionProgress({ remainingSessions: 5, totalSessions: 4 }), 100);
+assert.equal(subscriptionProgress({ remainingSessions: -1, totalSessions: 4 }), 0);
+assert.equal(subscriptionProgress({ remainingSessions: 0, totalSessions: 0 }), 0);
+console.log('10/10 amount and membership regression tests PASS');

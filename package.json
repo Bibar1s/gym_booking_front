@@ -1,0 +1,31 @@
+{
+  "name": "gym-booking-front",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host localhost --port 4173",
+    "test": "node scripts/run-tests.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "security:check": "node scripts/check-public-files.mjs",
+    "check": "npm run format:check && npm test && npm run security:check && npm run build",
+    "seed:users": "node --env-file=.env seed/create-users.mjs",
+    "seed:data": "node --env-file=.env seed/populate.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2",
+    "vite": "^6.0.0"
+  },
+  "description": "React frontend for Gym Booking System",
+  "engines": {
+    "node": ">=22"
+  }
+}

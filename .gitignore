@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+coverage/
+.pulse-qa-*/
+.qa-*/
+.DS_Store
+Thumbs.db
